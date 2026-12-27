@@ -13,7 +13,14 @@ Para abrir já em uma label, use `?label=nature`, `?label=ogum` ou `?label=natgu
 
 ## Pastas
 
-- `arquivos/`: tudo o que se baixa pelo site (logos, símbolos, folhas, fonte, modelos, tecidos, animações, perfil, paleta e guia em PDF)
+- `arquivos/`: tudo o que se baixa pelo site (logos, símbolos, folhas, fonte, modelos, tecidos, animações, perfil, paleta, guia em PDF, antes e depois em PDF e vídeo de apresentação)
 - `img/`: imagens do site. O CSS e o JavaScript ficam dentro do `index.html`.
 
 A Helvetica Neue é uma fonte comercial e não está incluída. Quem aplicar a marca precisa ter licença.
+
+## Autoria
+
+Projeto desenvolvido por Kelysson Duarte, Duark Design.
+
+@duarkdsgn  
+kelysson@duark.com.br
