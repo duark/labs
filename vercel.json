@@ -6,6 +6,16 @@
   "cleanUrls": true,
   "redirects": [
     {
+      "source": "/rebranding-nature",
+      "destination": "/rebranding-nature/",
+      "permanent": false
+    },
+    {
+      "source": "/rebranding-externa",
+      "destination": "/rebranding-externa/",
+      "permanent": false
+    },
+    {
       "source": "/rebranding-housegarden",
       "destination": "/rebranding-housegarden/",
       "permanent": false
