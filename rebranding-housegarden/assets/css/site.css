@@ -1,3 +1,4 @@
+@font-face{font-family:"Stack Sans Notch";src:url(../fonts/StackSansNotch.woff2) format("woff2");font-weight:400 600;font-display:swap}
 @font-face{font-family:"HG Reta";src:url(../fonts/HGEntalhe-Reta.woff) format("woff");font-display:swap}
 @font-face{font-family:"HG Encaixe";src:url(../fonts/HGEntalhe-Encaixe.woff) format("woff");font-display:swap}
 :root{--rosa:#FF35C4;--azul:#0A3BFF;--noite:#0A0030;--preto:#0B0B10;--nevoa:#ECEAE8;--lilas:#DCD6E6;--lima:#D8F53A;--laranja:#FF7A14;
