@@ -1,0 +1,13 @@
+House Garden 2027, cores
+
+Rosa      #FF35C4   rgb 255 53 196
+Magenta   #FF1F86   rgb 255 31 134
+Laranja   #FF7A14   rgb 255 122 20
+Azul      #0A3BFF   rgb 10 59 255
+Lima      #D8F53A   rgb 216 245 58
+Verde     #25DE7E   rgb 37 222 126
+Ciano     #3DF2FF   rgb 61 242 255
+Noite     #0A0030   rgb 10 0 48
+Nevoa     #ECEAE8   rgb 236 234 232
+Lilas     #DCD6E6   rgb 220 214 230
+Preto     #0B0B10   rgb 11 11 16

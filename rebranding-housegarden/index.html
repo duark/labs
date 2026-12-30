@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>House Garden 2027, identidade visual</title>
+<meta name="description" content="Identidade visual da House Garden, 20 de março de 2027: logo, tipografia, cores, aplicações e arquivos para baixar.">
+<!-- Pagina fora dos buscadores. Apague a linha abaixo quando a campanha for publica. -->
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#ECEAE8">
+<meta property="og:title" content="House Garden 2027, identidade visual">
+<meta property="og:description" content="Logo, tipografia, cores, aplicações e arquivos para baixar.">
+<!-- Para a miniatura aparecer no WhatsApp, troque pelo endereco completo: https://seudominio/assets/img/og.jpg -->
+<meta property="og:image" content="assets/img/og.jpg">
+<link rel="icon" href="assets/img/icone.png" type="image/png">
+<link rel="preload" href="assets/fonts/HGEntalhe-Reta.woff" as="font" type="font/woff" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Stack+Sans+Notch:wght@400;600&display=swap">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+<a class="pula" href="#ideia">Ir para o conteúdo</a>
+
+<nav class="nav" aria-label="Seções">
+  <a class="nav-logo" href="#inicio" aria-label="House Garden, voltar ao início"><img src="assets/img/logo-reta.svg" alt="" width="124" height="64"></a>
+  <div class="nav-l"><a href="#video">Vídeo</a><a href="#logo">Logo</a><a href="#letra">Letra</a><a href="#cor">Cor</a><a href="#uso">Uso</a><a href="#baixar">Baixar</a></div>
+</nav>
+
+<main>
+<header class="abre" id="inicio">
+  <picture><source media="(max-aspect-ratio: 105/100)" srcset="assets/img/abre-v.webp"><img class="abre-img" src="assets/img/abre-h.webp" alt="Orquídea em cores de câmera térmica atrás do nome House Garden, com vinhas em pixel" fetchpriority="high"></picture>
+  <canvas id="abre-tela" aria-hidden="true"></canvas>
+  <div class="so-leitor"><h1>House Garden</h1><p>Sábado, 20 de março de 2027. Bruno Be, Curol e Victor Lou.</p></div>
+</header>
+
+<section class="ideia" id="ideia">
+  <p class="frase">Uma flor carnívora vista por uma câmera de calor. O centro queima em rosa, a borda esfria até o azul, e a letra troca de cor quando encosta nela.</p>
+  <div class="malha">
+    <div class="col c1"><img src="assets/img/el-flor.webp" alt="Detalhe da orquídea em cores térmicas" loading="lazy" width="700" height="900"><div class="tx t-rosa"><h3>Orquídea térmica</h3><p>Flor em 3D, com superfície de metal líquido. A cor vem da luz refletida, lida como temperatura.</p></div></div>
+    <div class="col c2"><div class="tx t-lima"><h3>Letra entalhada</h3><p>Bastão pesado, curvas largas e um corte seco no canto das hastes. É esse corte que dá nome à fonte Entalhe.</p></div><img src="assets/img/el-letra.webp" alt="Detalhe das letras do logo sobre a flor" loading="lazy" width="1200" height="800"></div>
+    <div class="col c3"><img src="assets/img/el-vinha.webp" alt="Detalhe da vinha com espinhos desenhada em pixels" loading="lazy" width="700" height="900"><div class="tx t-azul"><h3>Vinha em pixel</h3><p>Sai das pontas do logo, cresce em degraus e fecha como garra.</p></div></div>
+    <div class="col c4"><div class="tx t-nevoa"><h3>Curvas de nível</h3><p>O chão é um mapa de jardim: linhas finas, sempre atrás de tudo.</p></div><img src="assets/img/el-nivel.webp" alt="Detalhe das linhas de curva de nível" loading="lazy" width="700" height="900"></div>
+  </div>
+</section>
+
+<section class="video" id="video">
+  <video id="filme" playsinline muted loop controls preload="none" poster="assets/img/filme-h.webp" aria-label="Vídeo de apresentação da identidade House Garden, sem som"></video>
+  <p>18 segundos, sem som. Os cortes seguem 120 BPM, então o vídeo já aceita uma faixa do line-up por cima.</p>
+</section>
+
+<section class="logo" id="logo">
+  <div class="palco" id="palco"><svg id="palco-svg" role="img" aria-label="Logo House Garden, formato Encaixe" viewBox="0 0 1008 520"><rect id="respiro" fill="none"/><g id="palco-g" fill-rule="evenodd"></g></svg></div>
+  <div class="painel">
+    <h2>Logo</h2>
+    <div class="esc" role="group" aria-label="Formato do logo" id="formatos">
+      <button type="button" data-f="encaixe" aria-pressed="true">Encaixe</button><button type="button" data-f="reta" aria-pressed="false">Reta</button><button type="button" data-f="empilhada" aria-pressed="false">Empilhada</button><button type="button" data-f="quadrada" aria-pressed="false">Quadrada</button>
+    </div>
+    <div class="fundos" role="group" aria-label="Cor de fundo" id="fundos"></div>
+    <p id="logo-uso" aria-live="polite"></p>
+    <button type="button" class="liga" id="ver-respiro" aria-pressed="false">Mostrar área livre</button>
+    <p class="leve">Deixe em volta o espaço de uma haste do H. Na tela, não use com menos de 64 px de largura.</p>
+    <div class="links" id="logo-links"></div>
+  </div>
+</section>
+
+<section class="letra" id="letra">
+  <div class="cab"><h2>Letra</h2><p>Duas fontes próprias, feitas do mesmo desenho do logo. Escreva um nome e veja as letras dividirem o espaço entre as linhas.</p></div>
+  <div class="monta">
+    <output class="encx" id="encx" for="l1 l2" aria-live="off"></output>
+    <form class="monta-f" onsubmit="return false">
+      <label>Linha de cima<input id="l1" value="VICTOR" maxlength="12" autocomplete="off" spellcheck="false"></label>
+      <label>Linha de baixo<input id="l2" value="LOU" maxlength="12" autocomplete="off" spellcheck="false"></label>
+      <button type="button" id="outro">Outro encaixe</button>
+    </form>
+  </div>
+  <div class="fontes">
+    <article class="f-reta"><h3>HG Entalhe Reta</h3><p>Nomes, datas, lotes e preços. É só digitar.</p>
+      <div class="glifos r" lang="pt-BR">ABCDEFGHIJKLM NOPQRSTUVWXYZ 0123456789 ÁÂÃÇÉÊÍÓÔÕÚ .,:;/!?&amp;@+$%ºª</div></article>
+    <article class="f-enc"><h3>HG Entalhe Encaixe</h3><p>Títulos em duas linhas. Cada letra tem três alturas e duas larguras.</p>
+      <dl class="vers"><div><dt>Normal</dt><dd>ea</dd></div><div><dt>Curta, ss01</dt><dd class="s1">ea</dd></div><div><dt>Longa, ss02</dt><dd class="s2">ea</dd></div><div><dt>Larga, ss03</dt><dd class="s3">ea</dd></div></dl></article>
+    <article class="f-txt"><h3>Stack Sans Notch</h3><p>Fonte gratuita do Google Fonts para texto corrido, legenda e letra miúda. Este parágrafo já está nela.</p></article>
+  </div>
+</section>
+
+<section class="cor" id="cor">
+  <div class="cab"><h2>Cor</h2><p>A identidade não tem cor chapada na flor, tem temperatura. Toque em qualquer ponto da régua para copiar o código.</p></div>
+  <div class="reguas" id="reguas"></div>
+  <div class="amostras" id="amostras"></div>
+  <p class="nota">Rosa, azul e lima são cores de tela e perdem brilho em impressão CMYK. Para impressos, peça prova de cor ou use tinta especial.</p>
+  <p class="copiado" id="copiado" role="status" aria-live="polite"></p>
+</section>
+
+<section class="artes" id="artes">
+  <div class="cab"><h2>Artes</h2>
+    <div class="esc" role="group" aria-label="Formato do logo nas artes" id="arte-f"><button type="button" data-f="encaixe" aria-pressed="true">Encaixe</button><button type="button" data-f="reta" aria-pressed="false">Reta</button><button type="button" data-f="empilhada" aria-pressed="false">Empilhada</button></div></div>
+  <div class="quatro" id="quatro"></div>
+</section>
+
+<section class="uso" id="uso">
+  <div class="cab"><h2>Uso</h2><p>Simulações em 3D para ver a identidade fora da tela.</p></div>
+  <div class="mosaico">
+    <figure class="m1"><img src="assets/img/uso-led.webp" alt="Painel de LED do palco com a arte principal e a plateia em silhueta" loading="lazy" width="1600" height="900"><figcaption>Painel de palco</figcaption></figure>
+    <figure class="m2"><img src="assets/img/uso-celular-v.webp" alt="Dois celulares com o story da festa" loading="lazy" width="1080" height="1350"><figcaption>Story</figcaption></figure>
+    <figure class="m3"><img src="assets/img/uso-copo-v.webp" alt="Três copos com logo e nomes dos artistas" loading="lazy" width="1080" height="1350"><figcaption>Copos</figcaption></figure>
+    <figure class="m4"><img src="assets/img/uso-parede.webp" alt="Parede com cartazes das quatro artes colados lado a lado" loading="lazy" width="1600" height="900"><figcaption>Lambe-lambe</figcaption></figure>
+    <figure class="m5"><img src="assets/img/uso-pulseira.webp" alt="Pulseiras de acesso com o nome da festa" loading="lazy" width="1600" height="900"><figcaption>Pulseira</figcaption></figure>
+    <figure class="m6"><img src="assets/img/uso-bandeira.webp" alt="Bandeiras com os nomes dos artistas" loading="lazy" width="1600" height="900"><figcaption>Bandeiras</figcaption></figure>
+  </div>
+</section>
+
+<section class="baixar" id="baixar">
+  <div class="cab"><h2>Baixar</h2></div>
+  <!--DOWNLOADS-->
+  <ul class="lista">
+    <li><a href="downloads/house-garden_kit-completo.zip" download><strong>Kit completo</strong><span>Tudo o que está abaixo, em um arquivo</span><em>55,0 MB</em></a></li>
+    <li><a href="downloads/house-garden_guia.pdf" download><strong>Guia em PDF</strong><span>Resumo da identidade para mandar por mensagem</span><em>1,9 MB</em></a></li>
+    <li><a href="downloads/house-garden_logo.zip" download><strong>Logo</strong><span>Quatro desenhos em SVG, PDF e PNG, preto e branco</span><em>722 KB</em></a></li>
+    <li><a href="downloads/house-garden_fontes.zip" download><strong>Fontes</strong><span>HG Entalhe Reta e HG Entalhe Encaixe, em OTF</span><em>18 KB</em></a></li>
+    <li><a href="downloads/house-garden_artes.zip" download><strong>Artes</strong><span>As quatro artes nos três formatos de logo, 2160 × 2700 px</span><em>27,4 MB</em></a></li>
+    <li><a href="downloads/house-garden_apresentacao_horizontal.mp4" download><strong>Vídeo horizontal</strong><span>1920 × 1080, 18 segundos, sem som</span><em>11,8 MB</em></a></li>
+    <li><a href="downloads/house-garden_apresentacao_vertical.mp4" download><strong>Vídeo vertical</strong><span>1080 × 1920 para story e reels, sem som</span><em>13,2 MB</em></a></li>
+    <li><a href="downloads/house-garden_cores.zip" download><strong>Cores</strong><span>Paleta ASE para Adobe e lista de códigos</span><em>1 KB</em></a></li>
+  </ul>
+  <!--/-->
+  <details><summary>Como usar a fonte Encaixe</summary>
+    <ol><li>Escreva a linha de cima em MAIÚSCULAS e a de baixo em minúsculas.</li><li>Use entrelinha de 75% do corpo. Corpo 100, entrelinha 75.</li><li>Troque a versão de cada letra nos conjuntos estilísticos do OpenType: 1 é curta, 2 é longa, 3 é larga.</li><li>Onde a letra de cima for longa, a de baixo precisa ser curta, e vice-versa.</li></ol></details>
+</section>
+</main>
+
+<footer class="fim"><img src="assets/img/logo-encaixe-branco.svg" alt="House Garden" width="1008" height="520" loading="lazy"><p>Sábado, 20 de março de 2027</p></footer>
+
+<script src="assets/js/dados.js"></script>
+<script src="assets/js/flor.js"></script>
+<script src="assets/js/kv.js"></script>
+<script src="assets/js/site.js"></script>
+</body>
+</html>
