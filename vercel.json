@@ -4,6 +4,13 @@
   "buildCommand": "",
   "outputDirectory": ".",
   "cleanUrls": true,
+  "redirects": [
+    {
+      "source": "/rebranding-housegarden",
+      "destination": "/rebranding-housegarden/",
+      "permanent": false
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)",
